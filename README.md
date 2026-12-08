@@ -36,6 +36,8 @@ AI-Helpdesk-Langchain/
 ├── pipeline.py       # LangGraph pipeline / StateGraph
 ├── agents.py         # LangChain agent definitions
 ├── tools.py          # Database & utility functions
+├── rag/              # Document loading, indexing, and retrieval
+├── tests/            # Workflow and multi-agent tests
 ├── requirements.txt  # Python dependencies
 └── README.md
 ```
@@ -46,8 +48,8 @@ AI-Helpdesk-Langchain/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/KESHAV531PANDEY/AI-Helpdesk-Langchain.git
-cd AI-Helpdesk-Langchain
+git clone https://github.com/prakharsingh-data/ai-helpdesk-langchain.git
+cd ai-helpdesk-langchain
 ```
 
 ### 2. Create a virtual environment
