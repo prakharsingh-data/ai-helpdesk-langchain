@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+pandas
+plotly
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+ollama
+mysql-connector-python

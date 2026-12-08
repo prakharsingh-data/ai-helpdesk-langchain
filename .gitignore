@@ -1,0 +1,12 @@
+.env
+env
+*.db
+__pycache__/
+.venv/
+venv/
+.streamlit/
+.mysql-data/
+.pytest_cache/
+*.sqlite
+*.sqlite3
+.DS_Store
